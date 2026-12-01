@@ -19,7 +19,7 @@
         }
     ],
     "require": {
-        "nswdpc/silverstripe-elemental-iframe":"^2",
+        "nswdpc/silverstripe-elemental-iframe":"^2 || ^3",
         "codem/silverstripe-html5-inputs": "^2",
         "silverstripe/framework" : "^6"
     },
